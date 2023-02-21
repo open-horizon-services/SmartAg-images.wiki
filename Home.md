@@ -2,4 +2,4 @@ Welcome to the SmartAg-images wiki!  This repo is meant to contain images (media
 
 Images should be close-up, well-lit, cropped, in focus, and sized 320 by 240 in landscape orientation.  They should be stored in a folder that identifies the plant species and variant.  All commits/contributions should be signed-off so that there is an attestation of provenance and an assurance that the image is being contributed to this effort for the stated purpose.
 
-When collecting images of a plant, it is recommended to also capture an image of the plant or seed source for [labelling purposes](https://github.com/open-horizon-services/SmartAg-images/wiki/Image-Processing).
+When collecting images of a plant, it is recommended to also capture an image of the plant or seed source for [labelling purposes](https://github.com/open-horizon-services/SmartAg-images/wiki/Image-Processing#image-labelling).
