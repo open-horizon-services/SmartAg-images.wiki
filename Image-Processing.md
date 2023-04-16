@@ -13,6 +13,7 @@ Images should be close-up, well-lit, cropped, in focus, and sized 320 by 240 in 
 3. Resize images (cropping if needed) to 320x240 pixels at 72 pixels per inch
 4. Strip any PII.  Example, strip geolocation info by running `exiftool -geotag= *.jpg`
 5. Add and commit images: `git add .` and `git commit -s -m "Issue-##: Adding images for <plant name here>"`
+6. For now, add to [this Box folder](https://ibm.ent.box.com/folder/203464814491?s=86st5xoqeruajajx9egj9jctpl7djzi6) in an appropriately-named directory.
 
 ## Image Labelling
 
